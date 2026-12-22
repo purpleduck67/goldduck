@@ -1,0 +1,86 @@
+name: Adaugă un material
+description: Propune un curs, seminar, laborator, subiect sau model de examen.
+title: "[Material] "
+body:
+  - type: dropdown
+    id: domeniu
+    attributes:
+      label: Domeniu
+      options:
+        - CTI
+        - Informatică
+        - Matematică
+    validations:
+      required: true
+  - type: dropdown
+    id: an
+    attributes:
+      label: An de studiu
+      options: ["1", "2", "3", "4"]
+    validations:
+      required: true
+  - type: dropdown
+    id: semestru
+    attributes:
+      label: Semestru
+      options: ["1", "2"]
+    validations:
+      required: true
+  - type: input
+    id: disciplina
+    attributes:
+      label: Disciplina
+      placeholder: Programare orientată pe obiecte
+    validations:
+      required: true
+  - type: dropdown
+    id: tip
+    attributes:
+      label: Tipul materialului
+      options:
+        - Curs
+        - Seminar
+        - Laborator
+        - Examen
+        - Model de examen
+        - Colocviu
+        - Model de colocviu
+        - Test
+        - Temă
+        - Proiect
+    validations:
+      required: true
+  - type: dropdown
+    id: incadrare
+    attributes:
+      label: Încadrare în plan
+      options:
+        - Plan curent
+        - Arhivă curriculară
+        - De verificat
+    validations:
+      required: true
+  - type: input
+    id: perioada
+    attributes:
+      label: An universitar sau promoție
+      placeholder: 2025-2026
+  - type: input
+    id: context
+    attributes:
+      label: Serie, grupă, specializare sau titular
+      placeholder: Seria 13, grupa 133, Informatică IF
+  - type: textarea
+    id: material
+    attributes:
+      label: Fișier sau link
+      description: Atașează fișierul sau introdu linkul sursă. Adaugă numele autorului și capitolul, dacă le cunoști.
+    validations:
+      required: true
+  - type: checkboxes
+    id: distribuire
+    attributes:
+      label: Distribuire
+      options:
+        - label: Am dreptul să distribui fișierul atașat sau trimit un link către sursa publică originală.
+          required: true
