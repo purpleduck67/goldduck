@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<title>LABORATORUL 9 | Tehnici Web</title>
+<style>
+body {
+           font-family: Arial, sans-serif;
+           line-height: 1.6;
+           margin: 0;
+           padding: 0;
+           background-color: #f4f4f4;
+       }
+       header {
+           background: #35424a;
+           color: #ffffff;
+           padding: 20px 0;
+           text-align: center;
+       }
+       h1 {
+           margin: 0;
+           font-size: 2.5em;
+       }
+
+       section {
+           margin: 20px auto;
+           background-color: #fff;
+           padding: 20px;
+           border-radius: 8px;
+           box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+           max-width: 900px;
+       }
+       h2 {
+           color: #35424a;
+       }
+       ol {
+           padding-left: 20px;
+       }
+
+       ol, ul > li {margin-bottom:20px;}
+       ol li, ul li > ul {margin-bottom:5px;}
+</style>
+
+</head>
+<body>
+<header>
+  <h1>Laboratorul 9</h1>
+</header>
+
+
+<section>
+
+<h2>Tema 9.1 (dicționar)</h2>
+<p>Se consideră documentul html <b>e1.html</b> și fișierul <b>dictionar.json</b>.</p>
+
+<p>Scrieți cod JavaScript pentru a rezolva:</p>
+
+<ol>
+<li>La încarcarea paginii, utilizatorul introduce un cuvânt în campul input de tip text
+și selectează limba în care dorește traducerea (engleză sau franceză).
+</li>
+<li>La click pe butonul cu id-ul "traducere":
+<ul>
+<li>se face o cerere Ajax către fișierul dictionar.json;</li>
+
+<li>datele din fișier sunt preluate și procesate;</li>
+
+<li>dacă cuvântul introdus in input se găsește în dicționar, se afișează traducerea în limba selectată;</li>
+
+<li>dacă cuvântul nu există în fișier, se afișează un mesaj de tipul:
+"Cuvântul nu există în dicționar"</li>
+</ul>
+</ol>
+<h2>Tema 9.2 (catalog de cărți)</h2>
+
+<p>Se consideră documentul html <b>e2.html</b> și fișierele JSON <b>bele.json</b>, <b>copii.json</b> și <b>psiho.json</b>.
+</p>
+<p>Scrieți cod JavaScript pentru a rezolva:</p>
+<ol>
+<li>La încărcarea paginii, în elementul &lt;select &gt; există opțiunile: Beletristică, Copii, Psihologie.</li>
+
+<li>Când utilizatorul selectează o categorie:
+  <ul>
+
+
+<li>se face o cerere Ajax către fișierul JSON corespunzător (
+
+bele.json pentru Beletristică,
+
+copii.json pentru Copii,
+
+psiho.json pentru Psihologie)
+</li>
+<li>datele primite se afișează în secțiunea cu id-ul "carti" sub forma unor elemente:
+<ul>
+<li> &lt; figure &gt;
+  <ul>
+
+<li>&lt;img&gt; cu coperta cărții</li>
+
+<li>&lt;figcaption&gt; cu descrierea cărții</li>
+</ul>
+</li>
+<li>câte unul pentru fiecare carte din fișierul ales.</li>
+</ul>
+</ol>
+
+<h2>Tema 9.3 (JSON vs XML)</h2>
+
+<p>Se consideră documentul html <b>e3.html</b>. Creați fișierele
+<b>filme.json</b> și <b>filme.xml</b> care conțin informații despre cel puțin două filme preferate (titlu, an, gen, actor).
+În pagina html există două butoane: "Încărcare JSON" și "Încărcare XML"</p>
+<p>Scrieți cod JavaScript pentru a rezolva:</p>
+<ol>
+
+<li>La click pe butonul "Încărcare JSON":
+
+<ul>
+<li>se face o cerere Ajax către <i>filme.json</i></li>
+<li>datele primite sunt convertite într-un obiect JavaScript</li>
+<li>filmele sunt afișate sub forma de liste în div-ul cu id-ul "rezultat",
+  fiecare film având un &lt;ul&gt; propriu cu elemente &lt;li&gt; pentru titlu, an, gen, actor
+</ul>
+
+</li>
+
+<li>La click pe butonul "Încărcare XML":
+<ul>
+  <li>se face o cerere Ajax către <i>filme.xml</i></li>
+  <li>datele XML primite sunt convertite într-un DOM XML
+(se poate folosi DOMParser sau xhr.responseXML)</li>
+  <li>filmele sunt afișate în același mod, cu liste</li>
+</ul>
+</li>
+<li>La fiecare încărcare, listele anterioare se șterg și se afișează doar datele noi.
+</li>
+</ol>
+</section>
+</body>
+</html>

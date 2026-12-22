@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<title>LABORATORUL 8 | Tehnici Web</title>
+<style>
+body {
+           font-family: Arial, sans-serif;
+           line-height: 1.6;
+           margin: 0;
+           padding: 0;
+           background-color: #f4f4f4;
+       }
+       header {
+           background: #35424a;
+           color: #ffffff;
+           padding: 20px 0;
+           text-align: center;
+       }
+       h1 {
+           margin: 0;
+           font-size: 2.5em;
+       }
+
+       section {
+           margin: 20px auto;
+           background-color: #fff;
+           padding: 20px;
+           border-radius: 8px;
+           box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+           max-width: 900px;
+       }
+       h2 {
+           color: #35424a;
+       }
+       ol {
+           padding-left: 20px;
+       }
+
+       ol, ul > li {margin-bottom:20px;}
+       ol li, ul li > ul {margin-bottom:5px;}
+</style>
+
+</head>
+<body>
+<header>
+  <h1>Laboratorul 8</h1>
+</header>
+
+
+<section>
+
+<h2>Tema 8.1</h2>
+<p>Se considera documentul html <strong>e1.html</strong>
+   care contine un input de tip text cu id-ul "mesaj" si un buton "Salveaza mesaj" cu id-ul "salveaza".
+  Scrieti cod JavaScript pentru a implementa urmatoarele:</p>
+  <ul>
+<li> La incarcarea paginii, dupa introducerea in input a unui mesaj personalizat si apasarea butonului "Salveaza mesaj" se va
+  salva in localStorage mesajul din input, va aparea un alert cu mesajul "Mesajul a fost salvat!"
+  iar continutul paragrafului cu clasa "afiseaza" se va actualiza cu noul mesaj.</li>
+<li> Mesajul este afisat din localStorage in paragraful "afiseaza" ori de cate ori pagina este reincarcata.</li>
+<li> La click pe body se va sterge mesajul din localStorage iar paragraful va reveni la continutul initial.</li>
+</ul>
+
+<h2>Tema 8.2</h2>
+<p>Se considera documentul html <strong>e2.html</strong> care permite utilizatorului sa introduca date personale (nume, email si varsta). Scrieti cod JavaScript pentru a
+  implementa urmatoarele:</p>
+  <ul>
+<li> La incarcarea paginii, dupa introducerea datelor in campurile input si
+  apasarea butonului "Salveaza detaliile" se vor salva informatiile ca obiect in localStorage,
+ va aparea un alert cu mesajul "Datele au fost salvate!" iar informatiile salvate vor fi afisate sub forma de paragrafe (sau lista) in divul cu id-ul "informatii". </li>
+<li> Informatiile din localStorage vor fi afisate in pagina ori de cate ori pagina este reincarcata.</li>
+</ul>
+
+<h2>Tema 8.3</h2>
+
+<p>Consideram fisierul <strong>e3.html</strong>. Realizati urmatoarele cerinte: </p>
+<ol>
+<li>Adaugati in documentul html elemente pentru salvarea informatiilor despre o reteta:
+  <ul>
+  <li>un input de tip text pentru numele retetei</li>
+  <li>un input de tip number pentru durata retetei (in minute)</li>
+  <li>un select pentru categoria retetei (ex. Aperitiv, Fel Principal, Desert)</li>
+  <li>un buton "Adauga" pentru adaugarea retetei in lista de retete</li>
+  <li>un buton "Reset" pentru resetarea datelor</li>
+ </ul>
+ </li>
+<li>La apasarea butonului "Adauga", se vor prelua datele introduse in campurile formularului si se va crea un element li care va fi adaugat listei cu id-ul "retete".
+  Elementul li va contine si un buton cu textul "Sterge".</li>
+<li>La click pe butonul Sterge, reteta respectiva se va sterge din lista.</li>
+<li>Salvați lista retetelor în localStorage de fiecare data cand se adauga sau se sterge o reteta.
+La reincarcarea paginii, restaurati lista retetelor din localStorage.</li>
+<li>La click pe butonul Reset se vor sterge toate retetele din localStorage iar lista va deveni vida.</li>
+<ol>
+
+</section>
+</body>
+</html>

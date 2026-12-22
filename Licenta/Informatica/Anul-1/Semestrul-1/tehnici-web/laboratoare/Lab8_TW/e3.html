@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Organizator de Rețete</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    ul {
+    list-style-type:none;
+    padding: 0;
+    }
+    li {
+      margin: 5px 0;
+      width:30%;
+      padding: 10px;
+      border-radius: 5px;
+      border:1px solid grey;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    select {
+      margin-top:10px;
+      display:block;
+    }
+    button {
+      display:inline-block;
+      margin-top: 20px;
+    }
+  </style>
+<script src="e3.js"></script>
+</head>
+<body>
+  <h1>Organizator de Retete</h1>
+  Nume retea<input type="text" id="nume"><br>
+  Durata<input type="numeber" id="timp"><br>
+  Categoria<select>
+    <option value="Aperitiv">Aperitiv</option>
+    <option value="Desert">Desert</option>
+    <option value="Fel Principal">Fel Principal</option>
+  </select>
+  <button id="adauga">Adauga  buton</button>
+  <button id="reset">Reseteaza</button>
+
+  <p> Lista de retete</p>
+  <ul id="retete">
+
+  </ul>
+
+</body>
+</html>
